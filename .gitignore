@@ -1,6 +1,5 @@
 # Dependencies
 node_modules/
-package-lock.json
 
 # Logs
 logs
@@ -122,6 +121,3 @@ Thumbs.db
 .project
 .classpath
 .settings/
-
-# Project-specific
-contacts.json
